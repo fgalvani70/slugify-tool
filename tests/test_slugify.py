@@ -11,3 +11,7 @@ def test_multiple_spaces():
 
 def test_punctuation():
     assert slugify("Coffee, Tea & Cake!") == "coffee-tea-cake"
+
+
+def test_empty_string():
+    assert slugify("") == ""
