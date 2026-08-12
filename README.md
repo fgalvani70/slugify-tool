@@ -16,4 +16,4 @@ slugify("Hello World")  # -> "hello-world"
 pytest
 ```
 
-This project is meant to recieve small, incremental improvements.
+This project is meant to receive small, incremental improvements.
